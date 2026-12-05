@@ -46,7 +46,7 @@ for engine in locked:
     engine_path=root/engine["path"]
     assert git(engine_path,"rev-parse","HEAD").decode().strip()==engine["commit"]
     collect(git(engine_path,"archive","--format=zip",f"--prefix={engine['path']}/",engine["commit"]))
-entries["SOURCE_INFO.json"]=(json.dumps({"candidate":revision,"scope":"Private local candidate", "upstreams":[{"path":e["path"],"commit":e["commit"]} for e in locked]},indent=2)+"\n").encode()
+entries["SOURCE_INFO.json"]=(json.dumps({"candidate":revision,"scope":"Source archive", "upstreams":[{"path":e["path"],"commit":e["commit"]} for e in locked]},indent=2)+"\n").encode()
 entries["SOURCE_SHA256SUMS.txt"]="".join(f"{hashlib.sha256(data).hexdigest()}  {name}\n" for name,data in sorted(entries.items())).encode()
 with zipfile.ZipFile(target,"x",compression=zipfile.ZIP_DEFLATED,compresslevel=8) as archive:
     for name,data in sorted(entries.items()):

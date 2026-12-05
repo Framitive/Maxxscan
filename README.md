@@ -18,7 +18,7 @@ For a Git checkout, fetch the pinned submodules first.
 git -c core.longpaths=true submodule update --init --recursive
 ```
 
-A source archive already contains both pinned upstream trees. Extract it and run from the directory with `compose.yaml`.
+The `MAXXSCAN_v1.0.0_SOURCE.zip` asset in GitHub Releases contains both pinned upstream trees. Extract it and run from the directory with `compose.yaml`. GitHub-generated Source code archives omit submodule contents. Use the dedicated release asset or initialize the submodules in a Git checkout.
 
 ```sh
 docker compose up --build --wait
@@ -61,10 +61,10 @@ MAXXSCAN-authored code is licensed under the [MIT License](LICENSE), copyright 2
 
 The free MAXXSCAN report uses two open-source engines and works without a FRAMITIVE account. Self-hosting keeps analytics and optional lead capture off. Report files can be shared explicitly where the device supports native file sharing. Copying the tool link shares the scanner address and keeps the report private.
 
-The planned public address is [framitive.com/maxxscan](https://framitive.com/maxxscan). The [public GitHub repository](https://github.com/Framitive/Maxxscan) uses `main`. The [hosted profile](apps/hosted/README.md) has completed private Cloudflare scan validation. Public scanning and the V1.0 release are pending their respective acceptance and release approvals.
+The planned public address is [framitive.com/maxxscan](https://framitive.com/maxxscan). The [public GitHub repository](https://github.com/Framitive/Maxxscan) uses `main`. The [hosted profile](apps/hosted/README.md) has completed private Cloudflare scan validation. Hosted scanning is unavailable. The OSS release is for self-hosting.
 
 See [deployment](docs/deployment.md) for environment variables and troubleshooting, [security](docs/security.md) for the trust boundaries, [contribution](CONTRIBUTING.md) for development, and [third-party notices](THIRD_PARTY_NOTICES.md) for dependency licenses.
 
 ## Availability
 
-The candidate runs locally with Docker Compose. Public hosted scanning is pending validation and approval. See the [release checklist](docs/release-checklist.md).
+v1.0.0 runs locally with Docker Compose. Public hosted scanning remains unavailable. See the [release checklist](docs/release-checklist.md).

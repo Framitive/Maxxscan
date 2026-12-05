@@ -1,6 +1,6 @@
 # Changelog
 
-## V1.0 candidate — unreleased
+## v1.0.0
 
 - Locked native OpenSEO and GEO Optimizer integrations.
 - Unified v1 API, parallel scans, report-local access and JSON export.
