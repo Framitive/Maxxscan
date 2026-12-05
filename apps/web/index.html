@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Free SEO and AI search diagnostics powered by open-source engines.">
+<title>MAXXSCAN. — SEO & AI Search Diagnostics</title>
+<link rel="stylesheet" href="./assets/site.css">
+<script type="module" src="./assets/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap nav">
+<a class="wordmark" href="./">MAXXSCAN<span>.</span></a>
+<nav aria-label="Main"><a href="#report" id="nav-demo">Sample report</a><a href="#methodology">Methodology</a><a id="github" hidden>GitHub</a></nav>
+</div></header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="hero-title">
+<div>
+<div class="signal">DIAGNOSTICS BY OPEN-SOURCE ENGINES</div>
+<h1 id="hero-title">SCAN EVERYTHING.<br><em>GROW ANYWHERE.</em></h1>
+<p class="intro">Free SEO &amp; AI search diagnostics powered by open-source engines.</p>
+<form id="scan-form" novalidate>
+<label for="url">Website URL</label>
+<div class="input-row"><input id="url" name="url" inputmode="url" autocomplete="url" placeholder="https://example.com" required aria-describedby="scan-error"><button id="submit" class="primary" disabled>SCAN NOW</button></div>
+<div id="scan-email-row" hidden>
+<label for="scan-email">Work email <span id="scan-email-optional" hidden>(optional)</span></label>
+<input id="scan-email" name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="scan-email-purpose scan-error">
+<p id="scan-email-purpose">We collect your email to record your report request. Marketing is optional and can be selected after the report.</p>
+</div>
+<div id="scan-verification" hidden></div>
+<p id="scan-error" class="form-error" role="alert" hidden></p>
+</form>
+<div class="actions"><button type="button" id="demo" class="text-button">View a sample report</button><span>Reports are available in this tab.</span></div>
+</div>
+<aside class="instrument" aria-label="Example diagnostic scores">
+<div class="instrument-head"><span>DIAGNOSTIC OUTPUT</span><span class="badge">DEMO</span></div>
+<div class="instrument-main" id="hero-scores"></div>
+<div class="instrument-foot"><span>01 / SEO</span><span>02 / AI SEARCH</span></div>
+</aside>
+</section>
+<section class="report-shell" id="report" hidden>
+<div class="wrap report-inner">
+<div class="section-top"><div><span class="badge" id="demo-label" hidden>DEMO / Sample report</span><h2>Scan report</h2><p id="report-url" class="report-url"></p></div><button class="outline" id="download" type="button" hidden>Download JSON</button></div>
+<div id="demo-controls" class="controls" hidden>
+<label for="scenario">Demo scenario</label><select id="scenario"><option value="complete">Complete</option><option value="partial">Partial</option><option value="failed">Failed</option><option value="empty">Empty findings</option><option value="unknown">Unknown scores</option></select>
+</div>
+<p id="scan-status" class="status" role="status" aria-live="polite"></p>
+<button id="retry" type="button" class="outline" hidden>Try again</button> <button id="stop" type="button" class="outline" hidden>Stop checking</button>
+<div id="engines" class="engines"></div>
+<section id="share-report" class="launch-panel" aria-label="Report sharing" hidden>
+<div class="launch-actions">
+<button type="button" class="outline" id="share-file">Share report file</button>
+<button type="button" class="outline" id="copy-tool-link">Copy tool link</button>
+</div><p id="share-status" role="status"></p>
+</section>
+<p id="coverage-note" class="coverage-note" hidden>Coverage is the share of reported findings measured. Unknown includes unverified engine advisories. Not applicable and skipped optional checks are excluded.</p>
+<section id="priorities" class="priorities" aria-labelledby="priority-title" hidden>
+<h3 id="priority-title">Priority Fixes</h3>
+<div id="priority-list"></div>
+</section>
+<aside class="business" id="business" aria-labelledby="business-title" hidden>
+<div><h3 id="business-title">STOP DIAGNOSING.<br><em>START GROWING.</em></h3>
+<p>Find your growth problems with MAXXSCAN. Fix them autonomously with ORGANICMAXXING BUSINESS.</p></div>
+<a id="business-link" href="" class="business-action">START MAXXING ↗</a>
+</aside>
+<section id="findings-area" aria-labelledby="findings-title" hidden>
+<div class="section-top findings-top"><h3 id="findings-title">Findings</h3><div class="controls filters">
+<label>Severity <select id="severity"><option value="">All severities</option><option>critical</option><option>high</option><option>medium</option><option>low</option><option>info</option><option>unknown</option></select></label>
+<label>Status <select id="status"><option value="">All statuses</option><option>pass</option><option>warn</option><option>fail</option><option>unknown</option><option value="not_applicable">Not applicable</option></select></label>
+<label>Source <select id="source"><option value="">All engines</option><option value="open-seo">OpenSEO</option><option value="geo-optimizer">GEO Optimizer</option></select></label>
+</div></div>
+<div class="finding-tools">
+<div><p id="finding-totals" class="finding-totals"></p><p id="finding-count" role="status"></p></div>
+<div class="finding-actions"><button type="button" id="expand-all" class="outline" disabled>Expand All</button><button type="button" id="collapse-all" class="outline" disabled>Collapse All</button></div>
+</div>
+<div id="findings"></div>
+</section>
+<section id="p2-post" class="launch-panel" aria-labelledby="p2-title" hidden>
+<h3 id="p2-title">Your next steps</h3>
+<p>Your full report is available above. Generate a free plan or request optional benefits.</p>
+<button id="p2-show-plan" class="outline" type="button">Show personalized action plan</button>
+<ol id="p2-plan" hidden></ol>
+<div><label class="launch-choice"><input data-benefit type="checkbox" value="action_plan"> FREE PERSONALIZED ACTION PLAN (interest registration)</label>
+<label class="launch-choice"><input data-benefit type="checkbox" value="rescan_alert"> FREE RE-SCAN ALERT (waitlist and permission for future reminders)</label>
+<label class="launch-choice"><input data-benefit type="checkbox" value="early_access"> FRAMITIVE EARLY ACCESS (waitlist)</label>
+<label class="launch-choice"><input data-benefit type="checkbox" value="early_discount"> FRAMITIVE EARLY DISCOUNT (interest registration, terms pending)</label></div>
+<label for="p2-business-type">Business type (optional, self-reported)</label>
+<select id="p2-business-type"><option value="">Skip this question</option></select>
+<div id="p2-email-post-row"><label for="p2-email-post">Work email for this request</label><input id="p2-email-post" type="email" maxlength="254" autocomplete="email"></div>
+<label class="launch-choice"><input id="p2-marketing-post" type="checkbox"> Email me FRAMITIVE marketing updates</label>
+<div id="p2-check-post"></div><div class="launch-actions"><button id="p2-save-post" class="outline" type="button">Request selected benefits</button>
+<button id="p2-cancel" class="outline" type="button" hidden>Cancel re-scan alert request</button></div>
+<p id="p2-status-post" role="status"></p>
+</section>
+<section id="launch-interest" class="launch-panel" aria-labelledby="launch-interest-title" hidden>
+<h3 id="launch-interest-title">Stay in touch with FRAMITIVE</h3>
+<p>Tell us what kind of work you do or register your interest. Your full report is already available above.</p>
+<form id="launch-form">
+<label for="launch-business-type">What kind of organization do you work with? (Optional)</label>
+<select id="launch-business-type" name="businessType"><option value="">Skip this question</option></select>
+<p class="launch-note">Your answer is self-reported. We do not infer your affiliation from the scanned site.</p>
+<label for="launch-email">Email</label><input id="launch-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+<label for="launch-website">Your business website (Optional)</label><input id="launch-website" name="website" type="url" inputmode="url" maxlength="500">
+<label class="launch-choice"><input name="scores" type="checkbox"> Include my two diagnostic scores</label>
+<label class="launch-choice"><input name="waitlist" type="checkbox"> Join the FRAMITIVE waitlist</label>
+<label class="launch-choice"><input name="marketing" type="checkbox"> Email me FRAMITIVE marketing updates</label>
+<p class="launch-note">Submitting records your email and the options you choose. Joining the waitlist is separate from marketing consent.</p>
+<div id="launch-verification"></div><button id="launch-submit" class="primary" type="submit">Submit interest</button>
+<p id="launch-status" role="status"></p>
+</form></section>
+</div>
+</section>
+<section class="wrap method" id="methodology">
+<div><p class="signal">METHODOLOGY</p><h2>How it works</h2><p class="method-note">SEO and AI Search Readiness are engine diagnostic scores. They do not measure search rankings, traffic, or observed AI citations.</p></div>
+<div class="method-list"><article><h3>One URL, two engines</h3><p>OpenSEO checks page-level SEO. GEO Optimizer checks whether the page has signals that help AI search systems interpret it.</p></article><article><h3>Trace every finding</h3><p>Each report keeps the engine, rule, evidence and coverage. Scores stay separate. Download the report as JSON.</p></article><article><h3>Privacy and limits</h3><p>A live scan fetches one public page and related diagnostic resources. The report link stays in this tab and is lost on reload. Avoid submitting sensitive URLs.</p></article></div>
+</section>
+<section class="wrap credits" aria-labelledby="credits-title">
+<h2 id="credits-title">Built on open source</h2>
+<div><ul class="credit-list">
+<li><a href="https://github.com/alexsilver8/open-seo">OpenSEO</a> <strong>v0.3.0</strong> by Alexander Silver · <a href="https://github.com/alexsilver8/open-seo/blob/v0.3.0/LICENSE">MIT license</a></li>
+<li><a href="https://github.com/Auriti-Labs/geo-optimizer-skill">GEO Optimizer</a> <strong>v4.30.4</strong> by Juan Camilo Auriti · <a href="https://github.com/Auriti-Labs/geo-optimizer-skill/blob/v4.30.4/LICENSE">MIT license</a></li>
+</ul><p>MAXXSCAN integrates the engines, normalizes their findings, and provides the report UI and self-hosting setup. MAXXSCAN-authored code is licensed under MIT, copyright 2026 Framitive.</p></div>
+</section>
+</main>
+<section id="launch-analytics" class="wrap launch-panel" aria-label="Usage analytics" hidden>
+<label class="launch-choice"><input type="checkbox" id="allow-analytics"> Allow optional usage analytics</label>
+<p class="launch-note">Records usage events and anonymous channel attribution. It stays off until you opt in.</p>
+</section>
+<footer class="wrap footer"><span class="wordmark">MAXXSCAN<span>.</span></span><span>Integrated and maintained by ORGANICMAXXING.</span></footer>
+</body>
+</html>

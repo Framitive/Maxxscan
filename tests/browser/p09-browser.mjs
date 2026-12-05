@@ -1,0 +1,50 @@
+import assert from "node:assert/strict";
+import { chromium } from "playwright";
+import { fileURLToPath } from "node:url";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+const base = process.argv[2] || "http://127.0.0.1:4307/";
+const evidence=new URL("./p09-evidence/",import.meta.url);
+await mkdir(evidence,{recursive:true});
+const browser=await chromium.launch({channel:"chrome",headless:true});
+try {
+  const page=await browser.newPage({viewport:{width:1440,height:1000},acceptDownloads:true});
+  const errors=[];
+  const network=[];
+  let posts=0;
+  page.on("pageerror",e=>errors.push(e.message));
+  page.on("request",req=>{
+    const url=new URL(req.url());
+    if(url.pathname==="/api/v1/scans"&&req.method()==="POST")posts++;
+    if(url.pathname.startsWith("/api/")) network.push({at:new Date().toISOString(),method:req.method(),route:url.pathname});
+  });
+  const watches=page.waitForResponse(async response=>{
+    if(!response.url().includes("/api/v1/scans/")||!response.ok())return false;
+    return (await response.json()).status==="complete";
+  });
+  await page.goto(base);
+  await page.locator("#url").fill("https://example.com/");
+  await page.locator("#url").press("Enter");
+  const raw=await (await watches).json();
+  await page.getByText("Scan complete.",{exact:false}).first().waitFor();
+  assert.equal(raw.status,"complete");
+  assert.equal(raw.requestedUrl,"https://example.com/");
+  assert.equal(posts,1);
+  assert.equal(await page.locator("#demo-label").isVisible(),false);
+  assert.equal(await page.locator(".engine").count(),2);
+  const grades=await page.locator(".engine .grade").allTextContents();
+  assert.deepEqual(grades,[`${raw.engines["open-seo"].score} / 100`,`${raw.engines["geo-optimizer"].score} / 100`]);
+  await page.screenshot({path:fileURLToPath(new URL("real-report-1440.png",evidence)),fullPage:true});
+  const [got]=await Promise.all([page.waitForEvent("download"),page.getByRole("button",{name:"Download JSON"}).click()]);
+  const body=await readFile(await got.path(),"utf8");
+  assert.deepEqual(JSON.parse(body),raw);
+  assert.ok(!body.includes("accessToken"));
+  assert.deepEqual(errors,[]);
+  await writeFile(new URL("report.json",evidence),body);
+  await page.getByRole("button",{name:"View a sample report"}).click();
+  await page.getByText("Demo scan complete.",{exact:false}).waitFor();
+  assert.equal(await page.locator("#demo-label").isVisible(),true);
+  assert.equal(posts,1);
+  const summary={at:new Date().toISOString(),posts,terminal:raw.status,scores:grades,downloadMatchesApi:true,demoSeparate:true,network,consoleErrors:errors.length};
+  await writeFile(new URL("browser-summary.json",evidence),JSON.stringify(summary,null,2)+"\n");
+  console.log(JSON.stringify(summary));
+}finally{await browser.close();}

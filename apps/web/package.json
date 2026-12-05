@@ -1,0 +1,15 @@
+{
+  "name": "maxxscan-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "node scripts/lint.mjs",
+    "start": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3"
+  }
+}

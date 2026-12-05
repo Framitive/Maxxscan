@@ -1,0 +1,112 @@
+x-runtime: &runtime
+  image: maxxscan-local:runtime
+  build:
+    context: .
+    dockerfile: ops/production/Dockerfile
+    target: application
+  network_mode: service:network
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  init: true
+  pids_limit: 96
+  tmpfs:
+    - /tmp:size=64m,mode=1777
+  depends_on:
+    guard:
+      condition: service_completed_successfully
+services:
+  network:
+    image: maxxscan-local:runtime
+    pull_policy: never
+    user: "65534:65534"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    read_only: true
+    pids_limit: 16
+    mem_limit: 48m
+    cpus: 0.2
+    command: [python, "-c", "import threading; threading.Event().wait()"]
+    ports:
+      - "127.0.0.1:${MAXXSCAN_HOST_PORT:-4307}:4307"
+    networks: [boundary]
+  guard:
+    image: maxxscan-local:network-guard
+    build:
+      context: .
+      dockerfile: ops/production/Dockerfile
+      target: network_guard
+    network_mode: service:network
+    depends_on: [network]
+    user: "0:0"
+    cap_drop: [ALL]
+    cap_add: [NET_ADMIN]
+    security_opt: [no-new-privileges:true]
+    read_only: true
+    pids_limit: 24
+    mem_limit: 64m
+    tmpfs:
+      - /run:size=2m
+  web:
+    <<: *runtime
+    user: "10000:10000"
+    working_dir: /app/apps/web
+    command: [node, scripts/serve.mjs]
+    environment:
+      MAXXSCAN_WEB_BIND: 0.0.0.0
+      MAXXSCAN_HOST_PORT: ${MAXXSCAN_HOST_PORT:-4307}
+      MAXXSCAN_GITHUB_URL: ${MAXXSCAN_GITHUB_URL:-https://github.com/Framitive/Maxxscan}
+      MAXXSCAN_BUSINESS_URL: ${MAXXSCAN_BUSINESS_URL:-}
+      MAXXSCAN_VERIFIED_BUSINESS_URL: ${MAXXSCAN_VERIFIED_BUSINESS_URL:-}
+    mem_limit: 128m
+    cpus: 0.75
+    healthcheck:
+      test: [CMD, python, "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:4307/',timeout=2).close()"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  api:
+    <<: *runtime
+    user: "10001:10001"
+    command: [python, "-m", apps.api]
+    mem_limit: 384m
+    cpus: 1.0
+    healthcheck:
+      test: [CMD, python, "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8400/internal/readiness',timeout=3).close()"]
+      interval: 8s
+      timeout: 4s
+      retries: 10
+  open-seo:
+    <<: *runtime
+    user: "10002:10002"
+    command: [python, "-m", apps.engine_api, open-seo]
+    environment:
+      MAXXSCAN_HEALTH_FILE: /tmp/maxxscan-ready
+    mem_limit: 640m
+    cpus: 1.25
+    healthcheck:
+      test: [CMD, python, "-c", "import urllib.request; from pathlib import Path; assert Path('/tmp/maxxscan-ready').read_text() == 'ready'"]
+      interval: 6s
+      timeout: 3s
+      retries: 12
+  geo-optimizer:
+    <<: *runtime
+    user: "10003:10003"
+    command: [python, "-m", apps.engine_api, geo-optimizer]
+    environment:
+      MAXXSCAN_HEALTH_FILE: /tmp/maxxscan-ready
+    mem_limit: 384m
+    cpus: 1.0
+    healthcheck:
+      test: [CMD, python, "-c", "from pathlib import Path; assert Path('/tmp/maxxscan-ready').read_text() == 'ready'"]
+      interval: 6s
+      timeout: 3s
+      retries: 12
+networks:
+  boundary:
+    driver: bridge
+    enable_ipv6: true
+    ipam:
+      config:
+        - subnet: ${MAXXSCAN_NETWORK_SUBNET:-10.249.217.0/28}
+        - subnet: ${MAXXSCAN_NETWORK_IPV6_SUBNET:-fd2b:9de5:7314:217::/64}

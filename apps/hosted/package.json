@@ -1,0 +1,1 @@
+{"name":"maxxscan-hosted-local","private":true,"type":"module","scripts":{"test":"node --test test/*.test.mjs"},"devDependencies":{"miniflare":"4.20260722.1"},"overrides":{"undici":"7.30.1","sharp":"0.35.6","ws":"8.23.1"}}

@@ -1,0 +1,6 @@
+[submodule "engines/open-seo"]
+	path = engines/open-seo
+	url = https://github.com/alexsilver8/open-seo.git
+[submodule "engines/geo-optimizer-skill"]
+	path = engines/geo-optimizer-skill
+	url = https://github.com/Auriti-Labs/geo-optimizer-skill.git

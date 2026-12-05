@@ -1,0 +1,2913 @@
+{
+  "schemaVersion": "1.0",
+  "scanId": "lmETWfRL7qLEfXSXbTI8mnNS",
+  "requestedUrl": "https://example.com/",
+  "resolvedUrl": "https://example.com/",
+  "createdAt": "2026-11-26T19:43:15.444144Z",
+  "completedAt": "2026-11-26T19:43:17.456725Z",
+  "status": "complete",
+  "engines": {
+    "open-seo": {
+      "engine": "open-seo",
+      "label": "SEO",
+      "engineVersion": "0.3.0",
+      "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620",
+      "status": "complete",
+      "elapsedMs": 766,
+      "score": 69.0,
+      "scoreScale": {
+        "min": 0.0,
+        "max": 100.0
+      },
+      "grade": "C+",
+      "resolvedUrl": "https://example.com/",
+      "categories": [
+        {
+          "id": "onpage",
+          "title": "On-page SEO",
+          "score": 48.0,
+          "scoreScale": {
+            "min": 0.0,
+            "max": 100.0
+          },
+          "grade": "D"
+        },
+        {
+          "id": "performance",
+          "title": "Performance",
+          "score": 94.0,
+          "scoreScale": {
+            "min": 0.0,
+            "max": 100.0
+          },
+          "grade": "A"
+        },
+        {
+          "id": "usability",
+          "title": "Usability",
+          "score": 89.0,
+          "scoreScale": {
+            "min": 0.0,
+            "max": 100.0
+          },
+          "grade": "A-"
+        },
+        {
+          "id": "security",
+          "title": "Security",
+          "score": 73.0,
+          "scoreScale": {
+            "min": 0.0,
+            "max": 100.0
+          },
+          "grade": "B-"
+        },
+        {
+          "id": "links",
+          "title": "Links",
+          "score": 91.0,
+          "scoreScale": {
+            "min": 0.0,
+            "max": 100.0
+          },
+          "grade": "A"
+        },
+        {
+          "id": "social",
+          "title": "Social",
+          "score": 17.0,
+          "scoreScale": {
+            "min": 0.0,
+            "max": 100.0
+          },
+          "grade": "F"
+        },
+        {
+          "id": "ai",
+          "title": "AI search",
+          "score": 71.0,
+          "scoreScale": {
+            "min": 0.0,
+            "max": 100.0
+          },
+          "grade": "B-"
+        }
+      ],
+      "coverage": {
+        "scope": "single-url",
+        "measuredFindings": 64,
+        "unknownFindings": 8,
+        "optional": {
+          "pageSpeedInsights": "not_run"
+        }
+      },
+      "findings": [
+        {
+          "id": "open-seo:title",
+          "category": "onpage",
+          "severity": "high",
+          "status": "warn",
+          "title": "Title tag",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "The title is short: 14 characters.",
+            "details": [
+              {
+                "kind": "code",
+                "text": "Example Domain"
+              }
+            ],
+            "weight": 3
+          },
+          "recommendation": "Lengthen it to 50–60 characters. Short titles waste space in search results and give fewer reasons to click.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "title",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:meta-description",
+          "category": "onpage",
+          "severity": "high",
+          "status": "fail",
+          "title": "Meta description",
+          "evidence": {
+            "upstreamStatus": "fail",
+            "summary": "The page has no meta description.",
+            "weight": 3
+          },
+          "recommendation": "Add a meta description of 120–160 characters that sums up the page and gives people a reason to click.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "meta-description",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:serp-preview",
+          "category": "onpage",
+          "severity": "low",
+          "status": "unknown",
+          "title": "Search result preview",
+          "evidence": {
+            "upstreamStatus": "info",
+            "summary": "How the page could appear in Google search results.",
+            "details": [
+              {
+                "kind": "serp",
+                "title": "Example Domain",
+                "url": "example.com",
+                "description": "This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes."
+              }
+            ],
+            "weight": 0
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "serp-preview",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:h1",
+          "category": "onpage",
+          "severity": "high",
+          "status": "fail",
+          "title": "H1 heading",
+          "evidence": {
+            "upstreamStatus": "fail",
+            "summary": "The page has no H1 heading.",
+            "weight": 3
+          },
+          "recommendation": "Add one H1 that states the topic of the page. It is the strongest heading signal for search engines and screen readers.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "h1",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:headings",
+          "category": "onpage",
+          "severity": "medium",
+          "status": "warn",
+          "title": "Heading structure",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "The page has no H2 headings.",
+            "details": [
+              {
+                "kind": "table",
+                "columns": [
+                  "H2",
+                  "H3",
+                  "H4",
+                  "H5",
+                  "H6"
+                ],
+                "rows": [
+                  [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              {
+                "kind": "list",
+                "items": []
+              }
+            ],
+            "weight": 1.5
+          },
+          "recommendation": "Break the content into sections with H2 subheadings. They help readers scan and help search engines understand the topics covered.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "headings",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:content-length",
+          "category": "onpage",
+          "severity": "medium",
+          "status": "fail",
+          "title": "Amount of content",
+          "evidence": {
+            "upstreamStatus": "fail",
+            "summary": "The page has only 25 words of readable text.",
+            "details": [
+              {
+                "kind": "metrics",
+                "items": [
+                  {
+                    "label": "Words",
+                    "value": "25"
+                  },
+                  {
+                    "label": "Text to HTML",
+                    "value": "27%"
+                  }
+                ]
+              }
+            ],
+            "weight": 2
+          },
+          "recommendation": "Pages with little text rarely rank. Explain the topic properly: aim for at least 500 words on pages you want found.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "content-length",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:keywords",
+          "category": "onpage",
+          "severity": "medium",
+          "status": "unknown",
+          "title": "Keyword consistency",
+          "evidence": {
+            "upstreamStatus": "info",
+            "summary": "There is not enough text to find the main keywords.",
+            "weight": 0
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "keywords",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:image-alt",
+          "category": "onpage",
+          "severity": "medium",
+          "status": "pass",
+          "title": "Image alt text",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page has no images to describe.",
+            "weight": 2
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "image-alt",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:canonical",
+          "category": "onpage",
+          "severity": "medium",
+          "status": "warn",
+          "title": "Canonical tag",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "The page has no canonical tag.",
+            "weight": 1.5
+          },
+          "recommendation": "Add <link rel=\"canonical\" href=\"…\"> pointing at the preferred URL, so copies with tracking parameters or other paths don't split your rankings.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "canonical",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:indexable",
+          "category": "onpage",
+          "severity": "high",
+          "status": "pass",
+          "title": "Search engines can index the page",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "Nothing on the page stops search engines from indexing it.",
+            "weight": 3
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "indexable",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:robots-txt",
+          "category": "onpage",
+          "severity": "high",
+          "status": "warn",
+          "title": "Robots.txt",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "There is no robots.txt (the server answered 404).",
+            "weight": 2
+          },
+          "recommendation": "Add a robots.txt at the root of the site. Even a simple one that allows everything and links to your sitemap helps crawlers.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "robots-txt",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:sitemap",
+          "category": "onpage",
+          "severity": "medium",
+          "status": "warn",
+          "title": "XML sitemap",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "We couldn't find an XML sitemap.",
+            "details": [
+              {
+                "kind": "list",
+                "items": [
+                  "Tried https://example.com/sitemap.xml",
+                  "Tried https://example.com/sitemap_index.xml",
+                  "Tried https://example.com/wp-sitemap.xml"
+                ]
+              }
+            ],
+            "weight": 1.5
+          },
+          "recommendation": "Publish a sitemap.xml listing the pages you want indexed, reference it from robots.txt and submit it in Google Search Console.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "sitemap",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:structured-data",
+          "category": "onpage",
+          "severity": "medium",
+          "status": "warn",
+          "title": "Structured data",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "The page has no structured data.",
+            "weight": 1.5
+          },
+          "recommendation": "Add schema.org markup as JSON-LD (Organization, Product, Article, FAQ…) to qualify for rich results and help search engines understand the page.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "structured-data",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:lang",
+          "category": "onpage",
+          "severity": "low",
+          "status": "pass",
+          "title": "Language",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page declares its language as \"en\".",
+            "weight": 1
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "lang",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:hreflang",
+          "category": "onpage",
+          "severity": "low",
+          "status": "unknown",
+          "title": "Hreflang tags",
+          "evidence": {
+            "upstreamStatus": "info",
+            "summary": "No hreflang tags. You only need them if the site has versions in several languages or regions.",
+            "weight": 0
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "hreflang",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:analytics",
+          "category": "onpage",
+          "severity": "low",
+          "status": "warn",
+          "title": "Analytics",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "We didn't find an analytics tool.",
+            "weight": 1
+          },
+          "recommendation": "Add analytics (Google Analytics, Plausible, Fathom, Umami…) so you can see which pages and searches bring visitors.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "analytics",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:friendly-url",
+          "category": "onpage",
+          "severity": "low",
+          "status": "pass",
+          "title": "Readable URL",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The URL is short and readable.",
+            "weight": 0.5
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "friendly-url",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:doctype",
+          "category": "onpage",
+          "severity": "low",
+          "status": "pass",
+          "title": "Doctype and encoding",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page declares an HTML5 doctype and its encoding.",
+            "weight": 0.5
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "doctype",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:local",
+          "category": "onpage",
+          "severity": "low",
+          "status": "unknown",
+          "title": "Local SEO signals",
+          "evidence": {
+            "upstreamStatus": "info",
+            "summary": "Only matters for businesses with a physical location or service area.",
+            "details": [
+              {
+                "kind": "kv",
+                "items": [
+                  [
+                    "Phone links",
+                    "None"
+                  ],
+                  [
+                    "Address on page",
+                    "No"
+                  ],
+                  [
+                    "LocalBusiness schema",
+                    "No"
+                  ]
+                ]
+              }
+            ],
+            "weight": 0
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "local",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:broken-links",
+          "category": "links",
+          "severity": "high",
+          "status": "pass",
+          "title": "Broken links",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page has no links to check.",
+            "weight": 3
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "broken-links",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:link-count",
+          "category": "links",
+          "severity": "medium",
+          "status": "warn",
+          "title": "Links on the page",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "The page doesn't link to any other page on the site.",
+            "details": [
+              {
+                "kind": "metrics",
+                "items": [
+                  {
+                    "label": "Internal",
+                    "value": "0"
+                  },
+                  {
+                    "label": "External",
+                    "value": "0"
+                  },
+                  {
+                    "label": "Nofollow",
+                    "value": "0"
+                  }
+                ]
+              }
+            ],
+            "weight": 1
+          },
+          "recommendation": "Link to related pages. Internal links help visitors keep going and help search engines find and rank the rest of the site.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "link-count",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:anchor-text",
+          "category": "links",
+          "severity": "medium",
+          "status": "pass",
+          "title": "Link text",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "Links have descriptive text.",
+            "weight": 1
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "anchor-text",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:internal-nofollow",
+          "category": "links",
+          "severity": "low",
+          "status": "pass",
+          "title": "Nofollow on internal links",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "No internal links are marked nofollow.",
+            "weight": 0.5
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "internal-nofollow",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:viewport",
+          "category": "usability",
+          "severity": "high",
+          "status": "pass",
+          "title": "Mobile viewport",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page is set up for mobile screens.",
+            "details": [
+              {
+                "kind": "code",
+                "text": "width=device-width,initial-scale=1"
+              }
+            ],
+            "weight": 3
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "viewport",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:labels",
+          "category": "usability",
+          "severity": "medium",
+          "status": "pass",
+          "title": "Labels on forms and buttons",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "Buttons have readable names.",
+            "weight": 1
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "labels",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:favicon",
+          "category": "usability",
+          "severity": "low",
+          "status": "warn",
+          "title": "Favicon",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "The site has no favicon.",
+            "weight": 1
+          },
+          "recommendation": "Add <link rel=\"icon\" href=\"/favicon.svg\"> (or a 48×48 PNG). Google shows it next to your result, and it helps people find your tab.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "favicon",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:apple-touch-icon",
+          "category": "usability",
+          "severity": "low",
+          "status": "warn",
+          "title": "Apple touch icon",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "The site has no apple-touch-icon.",
+            "weight": 0.5
+          },
+          "recommendation": "Add <link rel=\"apple-touch-icon\" href=\"/apple-touch-icon.png\"> with a 180×180 PNG. iPhones use it for home screen shortcuts and iMessage shows it next to shared links.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "apple-touch-icon",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:web-manifest",
+          "category": "usability",
+          "severity": "low",
+          "status": "unknown",
+          "title": "Web app manifest",
+          "evidence": {
+            "upstreamStatus": "info",
+            "summary": "The site doesn't link a web app manifest.",
+            "weight": 0
+          },
+          "recommendation": "Optional: a manifest.webmanifest with a name and 192×192 and 512×512 icons lets Android show your icon when people add the site to their home screen.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "web-manifest",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:theme-color",
+          "category": "usability",
+          "severity": "low",
+          "status": "warn",
+          "title": "Theme color",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "The page has no theme-color.",
+            "weight": 0.5
+          },
+          "recommendation": "Add <meta name=\"theme-color\" content=\"#…\"> in your brand color. Mobile browsers tint their toolbar with it and Discord uses it for link embeds.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "theme-color",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:font-size",
+          "category": "usability",
+          "severity": "low",
+          "status": "pass",
+          "title": "Legible font sizes",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "No text is set smaller than 12px inline.",
+            "weight": 0.5
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "font-size",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:iframes",
+          "category": "usability",
+          "severity": "low",
+          "status": "pass",
+          "title": "Iframes",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page doesn't use iframes.",
+            "weight": 0.5
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "iframes",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:plugins",
+          "category": "usability",
+          "severity": "low",
+          "status": "pass",
+          "title": "Legacy plugins",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page doesn't rely on Flash or Java.",
+            "weight": 1
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "plugins",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:email-privacy",
+          "category": "usability",
+          "severity": "low",
+          "status": "pass",
+          "title": "Email addresses",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "No email addresses are exposed in plain text.",
+            "weight": 0.5
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "email-privacy",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:deprecated-html",
+          "category": "usability",
+          "severity": "low",
+          "status": "pass",
+          "title": "Deprecated HTML",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page doesn't use deprecated HTML tags.",
+            "weight": 0.5
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "deprecated-html",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:inline-styles",
+          "category": "usability",
+          "severity": "low",
+          "status": "pass",
+          "title": "Inline styles",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page doesn't use inline styles.",
+            "weight": 0.5
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "inline-styles",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:web-vitals",
+          "category": "performance",
+          "severity": "high",
+          "status": "unknown",
+          "title": "Core Web Vitals",
+          "evidence": {
+            "upstreamStatus": "info",
+            "summary": "Turn on PageSpeed Insights in Settings to measure Core Web Vitals in a real browser.",
+            "weight": 0
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "web-vitals",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:response-time",
+          "category": "performance",
+          "severity": "high",
+          "status": "pass",
+          "title": "Server response time",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The server took 118 ms to start sending the page.",
+            "weight": 2
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "response-time",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:load-time",
+          "category": "performance",
+          "severity": "medium",
+          "status": "pass",
+          "title": "Download time",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page and its files downloaded in about 229 ms.",
+            "details": [
+              {
+                "kind": "list",
+                "items": [
+                  "Measured from the OpenSEO server without running JavaScript. Turn on PageSpeed Insights in Settings for real browser timings."
+                ]
+              }
+            ],
+            "weight": 1.5
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "load-time",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:page-size",
+          "category": "performance",
+          "severity": "medium",
+          "status": "pass",
+          "title": "Page size",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page weighs 2.5 KB.",
+            "details": [
+              {
+                "kind": "metrics",
+                "items": [
+                  {
+                    "label": "HTML",
+                    "value": "577 B"
+                  },
+                  {
+                    "label": "Scripts",
+                    "value": "1.9 KB"
+                  },
+                  {
+                    "label": "Styles",
+                    "value": "0 B"
+                  },
+                  {
+                    "label": "Images",
+                    "value": "0 B"
+                  },
+                  {
+                    "label": "Fonts",
+                    "value": "0 B"
+                  }
+                ]
+              }
+            ],
+            "weight": 2
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "page-size",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:requests",
+          "category": "performance",
+          "severity": "medium",
+          "status": "pass",
+          "title": "Number of requests",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page makes 2 requests for its HTML, scripts, styles and images.",
+            "weight": 1.5
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "requests",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:compression",
+          "category": "performance",
+          "severity": "high",
+          "status": "pass",
+          "title": "Compression",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page is compressed with br.",
+            "weight": 2
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "compression",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:http2",
+          "category": "performance",
+          "severity": "medium",
+          "status": "pass",
+          "title": "HTTP/2",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The server supports HTTP/2 and HTTP/3.",
+            "weight": 1
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "http2",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:images",
+          "category": "performance",
+          "severity": "medium",
+          "status": "pass",
+          "title": "Image optimization",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page loads no images.",
+            "weight": 1.5
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "images",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:caching",
+          "category": "performance",
+          "severity": "medium",
+          "status": "fail",
+          "title": "Browser caching",
+          "evidence": {
+            "upstreamStatus": "fail",
+            "summary": "0% of files are cached for a week or more.",
+            "details": [
+              {
+                "kind": "table",
+                "columns": [
+                  "File",
+                  "Cache-Control"
+                ],
+                "rows": [
+                  [
+                    "s.js",
+                    "Not set"
+                  ]
+                ]
+              }
+            ],
+            "weight": 1
+          },
+          "recommendation": "Send Cache-Control: max-age=31536000, immutable for versioned files, so repeat visitors load them from disk.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "caching",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:minification",
+          "category": "performance",
+          "severity": "medium",
+          "status": "pass",
+          "title": "Minified JavaScript and CSS",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "Scripts and stylesheets look minified.",
+            "weight": 1
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "minification",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:render-blocking",
+          "category": "performance",
+          "severity": "medium",
+          "status": "pass",
+          "title": "Render-blocking files",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "Nothing blocks the page from rendering.",
+            "weight": 1
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "render-blocking",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:redirects",
+          "category": "performance",
+          "severity": "medium",
+          "status": "pass",
+          "title": "Redirects",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page loads without redirects.",
+            "weight": 1
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "redirects",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:image-dimensions",
+          "category": "performance",
+          "severity": "low",
+          "status": "pass",
+          "title": "Image dimensions",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page has no images.",
+            "weight": 0.5
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "image-dimensions",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:lazy-loading",
+          "category": "performance",
+          "severity": "low",
+          "status": "pass",
+          "title": "Lazy-loaded images",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page has few images, so lazy loading matters little.",
+            "weight": 0.5
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "lazy-loading",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:dom-size",
+          "category": "performance",
+          "severity": "low",
+          "status": "pass",
+          "title": "DOM size",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page has 2 elements.",
+            "weight": 0.5
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "dom-size",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:open-graph",
+          "category": "social",
+          "severity": "medium",
+          "status": "fail",
+          "title": "Open Graph tags",
+          "evidence": {
+            "upstreamStatus": "fail",
+            "summary": "The page has no Open Graph tags, so shared links look bare.",
+            "details": [
+              {
+                "kind": "kv",
+                "items": [
+                  [
+                    "og:title",
+                    "Missing"
+                  ],
+                  [
+                    "og:description",
+                    "Missing"
+                  ],
+                  [
+                    "og:image",
+                    "Missing"
+                  ],
+                  [
+                    "og:url",
+                    "Missing"
+                  ],
+                  [
+                    "og:type",
+                    "Missing"
+                  ],
+                  [
+                    "og:site_name",
+                    "Missing"
+                  ]
+                ]
+              }
+            ],
+            "weight": 2
+          },
+          "recommendation": "Add og:title, og:description and og:image so links shared on Facebook, LinkedIn, Slack, WhatsApp and iMessage show a proper card.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "open-graph",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:og-image",
+          "category": "social",
+          "severity": "medium",
+          "status": "fail",
+          "title": "Share image",
+          "evidence": {
+            "upstreamStatus": "fail",
+            "summary": "There is no share image, so links show without a picture on most platforms.",
+            "details": [
+              {
+                "kind": "kv",
+                "items": [
+                  [
+                    "og:image",
+                    "Missing"
+                  ],
+                  [
+                    "og:image:alt",
+                    "Missing"
+                  ],
+                  [
+                    "Declared size",
+                    "Not declared"
+                  ]
+                ]
+              }
+            ],
+            "weight": 2
+          },
+          "recommendation": "Add <meta property=\"og:image\" content=\"https://…\"> with a 1200×630 JPEG or PNG under 1 MB. Make one per page if you can.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "og-image",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:twitter-card",
+          "category": "social",
+          "severity": "low",
+          "status": "warn",
+          "title": "X (Twitter) card",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "The page has no twitter:card tag, so X shows a small card.",
+            "details": [
+              {
+                "kind": "kv",
+                "items": [
+                  [
+                    "twitter:card",
+                    "Not set (falls back to Open Graph)"
+                  ],
+                  [
+                    "twitter:title",
+                    "Not set (falls back to Open Graph)"
+                  ],
+                  [
+                    "twitter:description",
+                    "Not set (falls back to Open Graph)"
+                  ],
+                  [
+                    "twitter:image",
+                    "Not set (falls back to Open Graph)"
+                  ],
+                  [
+                    "twitter:site",
+                    "Not set (falls back to Open Graph)"
+                  ]
+                ]
+              }
+            ],
+            "weight": 1
+          },
+          "recommendation": "Add <meta name=\"twitter:card\" content=\"summary_large_image\">. X reads the title and image from Open Graph if the twitter: ones are missing.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "twitter-card",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:social-profiles",
+          "category": "social",
+          "severity": "low",
+          "status": "warn",
+          "title": "Social profiles",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "The page doesn't link to any social profiles.",
+            "weight": 1
+          },
+          "recommendation": "Link to your social profiles (usually in the footer) and list them as sameAs in your Organization schema.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "social-profiles",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:ad-pixels",
+          "category": "social",
+          "severity": "low",
+          "status": "unknown",
+          "title": "Ad pixels",
+          "evidence": {
+            "upstreamStatus": "info",
+            "summary": "No advertising pixels found. Add one if you run social or search ads and want to measure them.",
+            "weight": 0
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "ad-pixels",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:https",
+          "category": "security",
+          "severity": "high",
+          "status": "pass",
+          "title": "HTTPS",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page is served over HTTPS.",
+            "weight": 3
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "https",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:https-redirect",
+          "category": "security",
+          "severity": "high",
+          "status": "fail",
+          "title": "HTTP redirects to HTTPS",
+          "evidence": {
+            "upstreamStatus": "fail",
+            "summary": "The http:// version of the page does not redirect to https://.",
+            "details": [
+              {
+                "kind": "code",
+                "text": "http://example.com/"
+              }
+            ],
+            "weight": 2
+          },
+          "recommendation": "Add a permanent (301) redirect from HTTP to HTTPS so there is one secure version of every page.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "https-redirect",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:ssl-certificate",
+          "category": "security",
+          "severity": "high",
+          "status": "pass",
+          "title": "SSL certificate",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The certificate is valid for another 88 days.",
+            "details": [
+              {
+                "kind": "kv",
+                "items": [
+                  [
+                    "Issued by",
+                    "SSL Corporation"
+                  ],
+                  [
+                    "Issued to",
+                    "example.com"
+                  ],
+                  [
+                    "Valid until",
+                    "Mon Feb 22 2027"
+                  ],
+                  [
+                    "Days left",
+                    "88"
+                  ],
+                  [
+                    "Protocol",
+                    "TLSv1.3"
+                  ]
+                ]
+              }
+            ],
+            "weight": 2
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "ssl-certificate",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:mixed-content",
+          "category": "security",
+          "severity": "high",
+          "status": "pass",
+          "title": "Mixed content",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "Everything on the page loads over HTTPS.",
+            "weight": 2
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "mixed-content",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:hsts",
+          "category": "security",
+          "severity": "medium",
+          "status": "warn",
+          "title": "HSTS",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "The site does not send a Strict-Transport-Security header.",
+            "weight": 1
+          },
+          "recommendation": "Send Strict-Transport-Security: max-age=31536000; includeSubDomains so browsers always use HTTPS.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "hsts",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:security-headers",
+          "category": "security",
+          "severity": "medium",
+          "status": "fail",
+          "title": "Security headers",
+          "evidence": {
+            "upstreamStatus": "fail",
+            "summary": "The site sends 0 of 5 recommended security headers.",
+            "details": [
+              {
+                "kind": "table",
+                "columns": [
+                  "Header",
+                  "Sent"
+                ],
+                "rows": [
+                  [
+                    "Content-Security-Policy",
+                    "No"
+                  ],
+                  [
+                    "X-Content-Type-Options",
+                    "No"
+                  ],
+                  [
+                    "X-Frame-Options",
+                    "No"
+                  ],
+                  [
+                    "Referrer-Policy",
+                    "No"
+                  ],
+                  [
+                    "Permissions-Policy",
+                    "No"
+                  ]
+                ]
+              }
+            ],
+            "weight": 1
+          },
+          "recommendation": "Add the missing headers at your server or CDN. They protect visitors from clickjacking, content sniffing and data leaks.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "security-headers",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:email-auth",
+          "category": "security",
+          "severity": "low",
+          "status": "pass",
+          "title": "Email authentication (SPF and DMARC)",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The domain has SPF and DMARC records.",
+            "details": [
+              {
+                "kind": "kv",
+                "items": [
+                  [
+                    "SPF",
+                    "v=spf1 -all"
+                  ],
+                  [
+                    "DMARC",
+                    "v=DMARC1;p=reject;sp=reject;adkim=s;aspf=s"
+                  ],
+                  [
+                    "Mail servers",
+                    "None"
+                  ]
+                ]
+              }
+            ],
+            "weight": 1
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "email-auth",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:cookies",
+          "category": "security",
+          "severity": "low",
+          "status": "pass",
+          "title": "Cookie security",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page doesn't set cookies when it loads.",
+            "weight": 0.5
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "cookies",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:server-signature",
+          "category": "security",
+          "severity": "low",
+          "status": "pass",
+          "title": "Server version exposure",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "Headers don't reveal software versions.",
+            "weight": 0.5
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "server-signature",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:server",
+          "category": "security",
+          "severity": "low",
+          "status": "unknown",
+          "title": "Server",
+          "evidence": {
+            "upstreamStatus": "info",
+            "summary": "Served by Cloudflare.",
+            "details": [
+              {
+                "kind": "kv",
+                "items": [
+                  [
+                    "IP address",
+                    "104.20.23.154"
+                  ],
+                  [
+                    "IPv6",
+                    "2606:4700:10::ac42:93f3"
+                  ],
+                  [
+                    "Server",
+                    "cloudflare"
+                  ]
+                ]
+              }
+            ],
+            "weight": 0
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "server",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:ai-crawlers",
+          "category": "ai",
+          "severity": "medium",
+          "status": "pass",
+          "title": "AI crawler access",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "Without a robots.txt, AI search and training crawlers may all read the site.",
+            "weight": 2
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "ai-crawlers",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:content-in-html",
+          "category": "ai",
+          "severity": "high",
+          "status": "warn",
+          "title": "Content without JavaScript",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "The HTML has only 25 words of text.",
+            "weight": 2
+          },
+          "recommendation": "Make sure the important text is in the HTML the server sends, not added later by JavaScript.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "content-in-html",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:entity-schema",
+          "category": "ai",
+          "severity": "medium",
+          "status": "warn",
+          "title": "Who is behind the site",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "Structured data doesn't say which organization or person publishes the site.",
+            "weight": 1
+          },
+          "recommendation": "Add Organization (or Person) JSON-LD with your name, logo, URL and sameAs links to your profiles. AI answers lean on clear entities.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "entity-schema",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:snippets",
+          "category": "ai",
+          "severity": "medium",
+          "status": "pass",
+          "title": "Snippet controls",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "Search engines and AI answers may quote the page.",
+            "weight": 1
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "snippets",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:semantic-html",
+          "category": "ai",
+          "severity": "low",
+          "status": "warn",
+          "title": "Semantic HTML",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "The page uses no structural elements like <main>, <header> or <footer>.",
+            "weight": 1
+          },
+          "recommendation": "Wrap the main content in <main> (or <article>) and use <header>, <nav> and <footer>, so machines can tell content from chrome.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "semantic-html",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:llms-txt",
+          "category": "ai",
+          "severity": "low",
+          "status": "warn",
+          "title": "llms.txt",
+          "evidence": {
+            "upstreamStatus": "warn",
+            "summary": "The site has no llms.txt.",
+            "weight": 1
+          },
+          "recommendation": "Consider adding /llms.txt: a short Markdown guide to your most important pages for AI tools. It is an emerging convention, not a ranking factor.",
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "llms-txt",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        },
+        {
+          "id": "open-seo:freshness",
+          "category": "ai",
+          "severity": "low",
+          "status": "pass",
+          "title": "Dates",
+          "evidence": {
+            "upstreamStatus": "pass",
+            "summary": "The page carries dates: Last-Modified header.",
+            "weight": 0.5
+          },
+          "recommendation": null,
+          "url": "https://example.com/",
+          "source": {
+            "engine": "open-seo",
+            "ruleId": "freshness",
+            "engineVersion": "0.3.0",
+            "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+          }
+        }
+      ],
+      "errors": []
+    },
+    "geo-optimizer": {
+      "engine": "geo-optimizer",
+      "label": "AI Search Readiness",
+      "engineVersion": "4.30.4",
+      "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63",
+      "status": "complete",
+      "elapsedMs": 2016,
+      "score": 36.0,
+      "scoreScale": {
+        "min": 0.0,
+        "max": 100.0
+      },
+      "grade": "foundation",
+      "resolvedUrl": null,
+      "categories": [
+        {
+          "id": "robots",
+          "title": "Robots",
+          "score": 14.0,
+          "scoreScale": {
+            "min": 0.0,
+            "max": 14.0
+          },
+          "grade": null
+        },
+        {
+          "id": "llms",
+          "title": "Llms",
+          "score": 0.0,
+          "scoreScale": {
+            "min": 0.0,
+            "max": 6.0
+          },
+          "grade": null
+        },
+        {
+          "id": "schema",
+          "title": "Schema",
+          "score": 0.0,
+          "scoreScale": {
+            "min": 0.0,
+            "max": 14.0
+          },
+          "grade": null
+        },
+        {
+          "id": "meta",
+          "title": "Meta",
+          "score": 5.0,
+          "scoreScale": {
+            "min": 0.0,
+            "max": 11.0
+          },
+          "grade": null
+        },
+        {
+          "id": "content",
+          "title": "Content",
+          "score": 2.0,
+          "scoreScale": {
+            "min": 0.0,
+            "max": 14.0
+          },
+          "grade": null
+        },
+        {
+          "id": "signals",
+          "title": "Signals",
+          "score": 3.0,
+          "scoreScale": {
+            "min": 0.0,
+            "max": 6.0
+          },
+          "grade": null
+        },
+        {
+          "id": "ai_discovery",
+          "title": "Ai discovery",
+          "score": 0.0,
+          "scoreScale": {
+            "min": 0.0,
+            "max": 3.0
+          },
+          "grade": null
+        },
+        {
+          "id": "brand_entity",
+          "title": "Brand entity",
+          "score": 0.0,
+          "scoreScale": {
+            "min": 0.0,
+            "max": 12.0
+          },
+          "grade": null
+        },
+        {
+          "id": "negative_penalty",
+          "title": "Negative penalty",
+          "score": -1.0,
+          "scoreScale": null,
+          "grade": null
+        },
+        {
+          "id": "google_ai",
+          "title": "Google AI eligibility signals",
+          "score": 13.0,
+          "scoreScale": {
+            "min": 0.0,
+            "max": 20.0
+          },
+          "grade": null
+        }
+      ],
+      "coverage": {
+        "scope": "single-url",
+        "measuredFindings": 9,
+        "unknownFindings": 29,
+        "optional": {
+          "modelCitationSamples": "not_run"
+        }
+      },
+      "findings": [
+        {
+          "id": "geo-optimizer:robots_txt",
+          "category": "robots",
+          "severity": "unknown",
+          "status": "fail",
+          "title": "Robots.txt",
+          "evidence": {
+            "score": 14,
+            "max": 14,
+            "passed": false,
+            "details": {
+              "found": false,
+              "bots_allowed": [],
+              "bots_missing": [],
+              "bots_blocked": [],
+              "bots_partial": [],
+              "citation_bots_ok": false,
+              "crawl_delay": null,
+              "citation_bots_explicit": false,
+              "sitemaps": [],
+              "status_code": 404
+            }
+          },
+          "recommendation": null,
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "robots_txt",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:llms_txt",
+          "category": "llms",
+          "severity": "unknown",
+          "status": "fail",
+          "title": "LLMs.txt",
+          "evidence": {
+            "score": 0,
+            "max": 6,
+            "passed": false,
+            "details": {
+              "found": false,
+              "has_h1": false,
+              "has_description": false,
+              "has_sections": false,
+              "has_links": false,
+              "word_count": 0,
+              "has_full": false,
+              "sections_count": 0,
+              "links_count": 0,
+              "has_blockquote": false,
+              "has_optional_section": false,
+              "companion_files_hint": false,
+              "validation_warnings": [],
+              "blocked_by_cdn": false
+            }
+          },
+          "recommendation": null,
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "llms_txt",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:schema_jsonld",
+          "category": "schema",
+          "severity": "unknown",
+          "status": "fail",
+          "title": "JSON-LD structured data",
+          "evidence": {
+            "score": 0,
+            "max": 14,
+            "passed": false,
+            "details": {
+              "has_website": false,
+              "has_webapp": false,
+              "has_faq": false,
+              "has_visible_faq": false,
+              "found_types": []
+            }
+          },
+          "recommendation": null,
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "schema_jsonld",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:meta_tags",
+          "category": "meta",
+          "severity": "unknown",
+          "status": "fail",
+          "title": "Meta tags",
+          "evidence": {
+            "score": 5,
+            "max": 11,
+            "passed": false,
+            "details": {
+              "has_title": true,
+              "has_description": false,
+              "has_canonical": false,
+              "has_og_title": false,
+              "has_og_description": false,
+              "has_og_image": false,
+              "og_type": "",
+              "title_text": "Example Domain",
+              "description_text": "",
+              "description_length": 0,
+              "title_length": 14,
+              "canonical_url": "",
+              "x_robots_noindex": false,
+              "x_robots_tag": "",
+              "has_noai": false,
+              "noai_value": ""
+            }
+          },
+          "recommendation": null,
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "meta_tags",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:content",
+          "category": "content",
+          "severity": "unknown",
+          "status": "fail",
+          "title": "Content",
+          "evidence": {
+            "score": 2,
+            "max": 14,
+            "passed": false,
+            "details": {
+              "has_h1": false,
+              "heading_count": 0,
+              "has_numbers": false,
+              "has_links": false,
+              "word_count": 27,
+              "h1_text": "",
+              "numbers_count": 0,
+              "external_links_count": 0,
+              "has_heading_hierarchy": false,
+              "has_lists_or_tables": false,
+              "has_front_loading": false,
+              "images_alt_ok": true
+            }
+          },
+          "recommendation": null,
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "content",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:signals",
+          "category": "signals",
+          "severity": "unknown",
+          "status": "pass",
+          "title": "Signals",
+          "evidence": {
+            "score": 3,
+            "max": 6,
+            "passed": true,
+            "details": {
+              "has_lang": true,
+              "lang_value": "en",
+              "has_rss": false,
+              "rss_url": "",
+              "has_freshness": false,
+              "freshness_date": "",
+              "freshness_valid": false
+            }
+          },
+          "recommendation": null,
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "signals",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:ai_discovery",
+          "category": "ai_discovery",
+          "severity": "unknown",
+          "status": "fail",
+          "title": "Ai discovery",
+          "evidence": {
+            "score": 0,
+            "max": 3,
+            "passed": false,
+            "details": {
+              "has_well_known_ai": false,
+              "has_summary": false,
+              "has_faq": false,
+              "has_service": false,
+              "summary_valid": false,
+              "faq_count": 0,
+              "endpoints_found": 0,
+              "has_webmcp_declaration": false,
+              "webmcp_declared_tool_count": 0,
+              "has_markdown": false
+            }
+          },
+          "recommendation": null,
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "ai_discovery",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:brand_entity",
+          "category": "brand_entity",
+          "severity": "unknown",
+          "status": "fail",
+          "title": "Brand entity",
+          "evidence": {
+            "score": 0,
+            "max": 12,
+            "passed": false,
+            "details": {
+              "brand_name_consistent": false,
+              "names_found": [
+                "Example Domain"
+              ],
+              "primary_name": "Example Domain",
+              "schema_desc_matches_meta": false,
+              "kg_pillar_count": 0,
+              "kg_pillar_urls": [],
+              "has_wikipedia": false,
+              "has_wikidata": false,
+              "has_linkedin": false,
+              "has_crunchbase": false,
+              "has_about_link": false,
+              "has_contact_info": false,
+              "has_geo_schema": false,
+              "has_hreflang": false,
+              "hreflang_count": 0,
+              "faq_depth": 0,
+              "has_recent_articles": false
+            }
+          },
+          "recommendation": null,
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "brand_entity",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:google_ai",
+          "category": "google_ai",
+          "severity": "unknown",
+          "status": "fail",
+          "title": "Google AI eligibility signals",
+          "evidence": {
+            "score": 13,
+            "max": 20,
+            "passed": false,
+            "details": {
+              "checked": true,
+              "points": 13,
+              "max_points": 20,
+              "final_url": "https://example.com/",
+              "redirect_hops": 0,
+              "checks": [
+                {
+                  "id": "G-INDEX",
+                  "status": "pass",
+                  "points": 5,
+                  "max_points": 5,
+                  "evidence": "HTTP 200, indexable, Googlebot allowed",
+                  "source_url": "https://developers.google.com/search/docs/essentials/technical",
+                  "evidence_level": "google-official"
+                },
+                {
+                  "id": "G-SNIPPET",
+                  "status": "pass",
+                  "points": 5,
+                  "max_points": 5,
+                  "evidence": "No snippet restrictions",
+                  "source_url": "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag",
+                  "evidence_level": "google-official"
+                },
+                {
+                  "id": "G-CANONICAL",
+                  "status": "fail",
+                  "points": 0,
+                  "max_points": 3,
+                  "evidence": "No rel=canonical: Google picks the canonical on its own",
+                  "source_url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+                  "evidence_level": "google-official"
+                },
+                {
+                  "id": "G-DATES",
+                  "status": "warn",
+                  "points": 1,
+                  "max_points": 2,
+                  "evidence": "No valid publication or update date found",
+                  "source_url": "https://developers.google.com/search/docs/appearance/publication-dates",
+                  "evidence_level": "heuristic"
+                },
+                {
+                  "id": "G-BYLINE",
+                  "status": "warn",
+                  "points": 1,
+                  "max_points": 2,
+                  "evidence": "No author found: Google asks 'who created the content'",
+                  "source_url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+                  "evidence_level": "heuristic"
+                },
+                {
+                  "id": "G-LINKS",
+                  "status": "fail",
+                  "points": 0,
+                  "max_points": 1,
+                  "evidence": "Links are not crawlable <a href> elements (JS routes or none)",
+                  "source_url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+                  "evidence_level": "google-official"
+                },
+                {
+                  "id": "G-VIEWPORT",
+                  "status": "pass",
+                  "points": 1,
+                  "max_points": 1,
+                  "evidence": "meta viewport present",
+                  "source_url": "https://developers.google.com/search/docs/appearance/page-experience",
+                  "evidence_level": "google-official"
+                },
+                {
+                  "id": "G-SITEMAP",
+                  "status": "fail",
+                  "points": 0,
+                  "max_points": 1,
+                  "evidence": "No robots.txt, no declared sitemap",
+                  "source_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+                  "evidence_level": "google-official"
+                },
+                {
+                  "id": "G-GENAI-CONTROL",
+                  "status": "manual",
+                  "points": 0,
+                  "max_points": 0,
+                  "evidence": "Check Search Console > Settings > Search generative AI control",
+                  "source_url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+                  "evidence_level": "google-official"
+                }
+              ]
+            }
+          },
+          "recommendation": null,
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "google_ai",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:98e5b0f6a8b2e7864c801464",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 0
+          },
+          "recommendation": "[G-CANONICAL] No rel=canonical: Google picks the canonical on its own — https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:d2bb427ee164f1c87e2282a1",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 1
+          },
+          "recommendation": "[G-DATES] No valid publication or update date found — https://developers.google.com/search/docs/appearance/publication-dates",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:18bebcca8e5d58b89683a4db",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 2
+          },
+          "recommendation": "[G-BYLINE] No author found: Google asks 'who created the content' — https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:fd3a4071eab8219239df5ec3",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 3
+          },
+          "recommendation": "[G-LINKS] Links are not crawlable <a href> elements (JS routes or none) — https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:e731b74939d866c9ef9b758a",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 4
+          },
+          "recommendation": "[G-SITEMAP] No robots.txt, no declared sitemap — https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:551b3e69859e8b2979c4ab65",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 5
+          },
+          "recommendation": "Create /llms.txt for AI indexing: geo llms --base-url https://example.com. Note: llms.txt is an organizational signal, not a proven ranking factor. It helps structure content for AI systems.",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:7e39af0339439db91698c95c",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 6
+          },
+          "recommendation": "Add WebSite JSON-LD schema to homepage",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:71b0ef4523defc8672c5bb08",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 7
+          },
+          "recommendation": "Add Organization JSON-LD schema with name, url, and logo",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:eec3cf59e21ccd0fea690083",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 8
+          },
+          "recommendation": "Add sameAs links in Organization schema to Wikipedia, Wikidata, LinkedIn, or Crunchbase for Knowledge Graph disambiguation",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:27c2b8d85748641e685807dc",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 9
+          },
+          "recommendation": "Add a visible /about or /chi-siamo link to build trust signals for AI",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:32940973ddfd4404ad0ae3ad",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 10
+          },
+          "recommendation": "Add address, telephone or contactPoint to Organization schema for entity validation",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:1baaa1b6a309bb232b6c3b1f",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 11
+          },
+          "recommendation": "Add a single H1 heading that clearly states the page topic",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:e85b4c86c36a9a486fa0adf6",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 12
+          },
+          "recommendation": "Expand content to 300+ words — AI engines need substance to cite",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:8f790ddb70b0fa1285dca196",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 13
+          },
+          "recommendation": "Add H2/H3 subheadings to structure content for AI extraction",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:83f8552e17103f2d8b9927a5",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 14
+          },
+          "recommendation": "Front-load key information in the first 30% of content for AI snippet selection",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:6d4fa6be26f121e61ae7e273",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 15
+          },
+          "recommendation": "Add <link rel=\"canonical\"> to prevent duplicate content issues in AI indexing",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:27b9b1f316efbd2f36e8c16c",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 16
+          },
+          "recommendation": "Add Open Graph tags (og:title, og:description, og:image) for AI and social previews",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:e243caf8fc4b2500cbc7a2b9",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 17
+          },
+          "recommendation": "Add optimized meta description (150-160 characters)",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:00bb1939d0a3991a54e8b9e8",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 18
+          },
+          "recommendation": "Add numerical data and concrete statistics",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:9bc04343e457648d71f5178c",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 19
+          },
+          "recommendation": "Cite authoritative sources with external links (increase AI credibility)",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:1fd82080c15bea429f44fcba",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 20
+          },
+          "recommendation": "Add RSS/Atom feed and link it in <head> with <link rel=\"alternate\" type=\"application/rss+xml\"> for AI discovery",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:6dc2f10d180ff59b5098e9fe",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 21
+          },
+          "recommendation": "Create /.well-known/ai.txt to define AI crawler permissions",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:34314b97eac6168f284af5be",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 22
+          },
+          "recommendation": "Create /ai/summary.json with site name and description for AI engines",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:c810467033cbe9b7a55601f1",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 23
+          },
+          "recommendation": "Create /ai/faq.json with structured FAQ for AI search visibility",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:86e3876be27b32735e52e15c",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 24
+          },
+          "recommendation": "Create /ai/service.json to describe service capabilities for AI",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:db24d4cd730fbb66947a1622",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 25
+          },
+          "recommendation": "Add potentialAction (SearchAction) to WebSite schema for AI agent discoverability",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:4698c258f8f6ca6277a4f97c",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 26
+          },
+          "recommendation": "Add descriptive labels to forms (label, aria-label) to make them usable by AI agents",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:0c5aa525a7e7cf6352f3eb3b",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 27
+          },
+          "recommendation": "Consider adding WebMCP toolname/tooldescription attributes to interactive elements for Chrome AI agent support",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        },
+        {
+          "id": "geo-optimizer:recommendations:5e14e8b651f5a1044f083c7e",
+          "category": "recommendations",
+          "severity": "unknown",
+          "status": "unknown",
+          "title": "Engine recommendation",
+          "evidence": {
+            "listIndex": 28
+          },
+          "recommendation": "⚠️ Content requires JavaScript to render (25 words in raw HTML). AI crawlers don't execute JS. Implement SSR, SSG, or pre-rendering.",
+          "url": "https://example.com",
+          "source": {
+            "engine": "geo-optimizer",
+            "ruleId": "recommendations",
+            "engineVersion": "4.30.4",
+            "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+          }
+        }
+      ],
+      "errors": []
+    }
+  },
+  "errors": []
+}

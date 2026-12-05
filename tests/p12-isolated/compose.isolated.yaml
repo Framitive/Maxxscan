@@ -1,0 +1,53 @@
+services:
+  network:
+    ports: !reset []
+    dns: [203.0.114.3]
+    networks:
+      boundary: {}
+      canary: {}
+  api:
+    command: [python, "-m", apps.api, "--concurrency", "2", "--queue-size", "2", "--rate-per-minute", "5", "--ttl-seconds", "2", "--engine-seconds", "6", "--scan-seconds", "7"]
+  fixture:
+    image: python@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1
+    user: "10000:10000"
+    cap_drop: [ALL]
+    read_only: true
+    security_opt: [no-new-privileges:true]
+    mem_limit: 96m
+    pids_limit: 64
+    environment:
+      P12_FIXTURE_ROLE: public
+    command: [python, /fixture/server.py]
+    volumes:
+      - ./tests/p12-isolated/server.py:/fixture/server.py:ro
+    networks:
+      boundary:
+        ipv4_address: 203.0.114.3
+  canary:
+    image: python@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1
+    user: "10000:10000"
+    cap_drop: [ALL]
+    read_only: true
+    security_opt: [no-new-privileges:true]
+    mem_limit: 96m
+    pids_limit: 32
+    environment:
+      P12_FIXTURE_ROLE: canary
+    command: [python, /fixture/server.py]
+    volumes:
+      - ./tests/p12-isolated/server.py:/fixture/server.py:ro
+    networks:
+      canary:
+        ipv4_address: 10.249.218.3
+networks:
+  boundary:
+    internal: true
+    ipam:
+      config: !override
+        - subnet: 203.0.114.0/28
+        - subnet: fd2b:9de5:7314:218::/64
+  canary:
+    internal: true
+    ipam:
+      config:
+        - subnet: 10.249.218.0/28
