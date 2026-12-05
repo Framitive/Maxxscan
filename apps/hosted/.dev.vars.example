@@ -1,0 +1,8 @@
+# Server only. Set in the approved environment, never in browser config.
+TURNSTILE_SECRET=
+RATE_KEY=
+POSTHOG_PROJECT_TOKEN=
+# The isolated local harness injects its verifier directly. There is no deployed bypass.
+
+SCAN_ACCESS_CLIENT_ID=
+SCAN_ACCESS_CLIENT_SECRET=

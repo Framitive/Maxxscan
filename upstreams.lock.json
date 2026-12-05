@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "method": "git-submodule",
+  "engines": [
+    {
+      "name": "open-seo",
+      "source": "https://github.com/alexsilver8/open-seo.git",
+      "tag": "v0.3.0",
+      "commit": "cc7b9e6f85c613c146d45d63486d246d8497e620",
+      "path": "engines/open-seo",
+      "license": "MIT",
+      "copyrightHolder": "Alexander Silver",
+      "licenseSha256": "313cade73cec5c4ef313259910097a68a5c5eb7f1fa4935cdc519ee6f9c43b42",
+      "dependencyManifest": "pnpm-lock.yaml",
+      "manifestSha256": "1e623f4f4459402e90636723a6f1c330f39826c4824420c28f69cecaa4bd40fb",
+      "effectiveDependencyFiles": {
+        "engines/open-seo-dependencies/package.json": "9f0d6cc3ffcf4daacef8f68336e9cfe51971884126ca2b805d5f876b6d862ca4",
+        "engines/open-seo-dependencies/pnpm-lock.yaml": "eae1befd56aa2cdb214bc1fb8125ced894b4506ee1513ca673b509406c6436cd",
+        "engines/open-seo-dependencies/pnpm-workspace.yaml": "2e3d56512c2717e0d41bc315686190d9ff53aa8b415f8d7ef2a7ad965757a24c"
+      }
+    },
+    {
+      "name": "geo-optimizer-skill",
+      "source": "https://github.com/Auriti-Labs/geo-optimizer-skill.git",
+      "tag": "v4.30.4",
+      "commit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63",
+      "path": "engines/geo-optimizer-skill",
+      "license": "MIT",
+      "copyrightHolder": "Juan Camilo Auriti",
+      "licenseSha256": "95a0634cf8546bddcf3a38baa4742e757f33dfba739e43e39d23a0bc3e854e0d",
+      "dependencyManifest": "pyproject.toml",
+      "manifestSha256": "c53ffa893a7508ca4c9b6ee4a425f6570544639c6c281a125e7cc11fec77b3cb",
+      "effectiveDependencyFiles": {
+        "engines/geo.build.requirements.txt": "f92da9d7275043caba0e3ff30e167015e452730006ea0862daa53672dc1164fc",
+        "engines/geo.windows-py311.requirements.txt": "4fe44d654ae7b4cfb577569fa697d13eced07cf376bdc96e9d5fb94c17e656f2"
+      }
+    }
+  ],
+  "effectiveDependencyHashEncoding": "LF-normalized text, SHA-256"
+}

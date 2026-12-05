@@ -1,0 +1,6 @@
+{
+  "app": "REPLACE_WITH_APPROVED_EXISTING_MODAL_APP",
+  "image": "REPLACE_WITH_PINNED_SCANNER_RUNTIME_IMAGE",
+  "target": "https://example.com/",
+  "timeout_seconds": 110
+}

@@ -1,0 +1,13 @@
+node_modules/
+.venv/
+__pycache__/
+.env
+.env.*
+!.env.example
+.runtime/
+
+/apps/hosted/dist/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.wrangler/

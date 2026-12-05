@@ -1,0 +1,17 @@
+{
+  "name": "REPLACE_WITH_APPROVED_PAGES_PROJECT",
+  "compatibility_date": "2026-07-22",
+  "pages_build_output_dir": "./dist",
+  "vars": {
+    "LEAD_CAPTURE_V2": "1",
+    "MAXXSCAN_PRE_SCAN_LEAD_MODE": "EMAIL_REQUIRED",
+    "TURNSTILE_SCAN_REQUIRED": "1",
+    "LAUNCH_ORIGINS": "https://www.framitive.com",
+    "POSTHOG_HOST": "https://us.i.posthog.com",
+    "POSTHOG_ENVIRONMENT": "production"
+  },
+  "services": [{"binding":"SCAN_GATEWAY","service":"REPLACE_WITH_APPROVED_GATEWAY"}],
+  "d1_databases": [
+    {"binding":"LEADS_DB","database_name":"REPLACE_WITH_APPROVED_DATABASE","database_id":"REPLACE_WITH_APPROVED_ID","migrations_dir":"migrations"}
+  ]
+}

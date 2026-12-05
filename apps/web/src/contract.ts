@@ -1,0 +1,24 @@
+export type Engine = "open-seo" | "geo-optimizer";
+export type FindingStatus = "pass" | "warn" | "fail" | "unknown" | "not_applicable";
+export type ScanStatus = "queued" | "running" | "complete" | "partial" | "failed";
+export type EngineStatus = "queued" | "running" | "complete" | "failed" | "timeout" | "not_run";
+export type Scale = { min: number; max: number };
+export type Issue = { code: string; message: string; engine?: string | null };
+export type Finding = { id: string; title: string; category: string; severity: string; status: FindingStatus;
+  evidence: Record<string, unknown>; recommendation: string | null; url: string;
+  source: { engine: string; ruleId: string; engineVersion: string; engineCommit: string } };
+export type EngineReport = { engine: Engine; label: string; engineVersion: string; engineCommit: string;
+  status: EngineStatus; elapsedMs: number | null; score: number | null; scoreScale: Scale | null;
+  grade: string | null; resolvedUrl: string | null; findings: Finding[]; errors: Issue[];
+  categories: { id: string; title: string; score: number | null; scoreScale: Scale | null; grade: string | null }[];
+  coverage: { scope: "single-url"; measuredFindings: number; unknownFindings: number; optional: Record<string, "not_run"> } };
+export type ScanReport = { schemaVersion: "1.0"; scanId: string; requestedUrl: string; resolvedUrl: string | null;
+  createdAt: string; completedAt: string | null; status: ScanStatus;
+  engines: Record<Engine, EngineReport>; errors: Issue[] };
+export type AcceptedScan = { scanId: string; accessToken: string; status: "queued"; leadSession?: string };
+export type ScanSubmission = { key: string; email?: string; attribution?: unknown };
+export type DiagnosticClient = {
+  submit(url: string, signal?: AbortSignal, challenge?: string, submission?: ScanSubmission): Promise<AcceptedScan>;
+  report(scanId: string, accessToken: string, signal?: AbortSignal): Promise<ScanReport>;
+};
+export type DemoFixture = { mode: "demo"; label: string; report: ScanReport };

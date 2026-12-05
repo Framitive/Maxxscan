@@ -1,0 +1,59 @@
+{
+  "name": "REPLACE_WITH_APPROVED_MAXXSCAN_GATEWAY",
+  "main": "./src/worker.mjs",
+  "compatibility_date": "2026-12-03",
+  "workers_dev": false,
+  "preview_urls": false,
+  "containers": [
+    {
+      "class_name": "ScanContainer",
+      "scheduling_policy": "durable_object",
+      "images": {
+        "base": {
+          "image": "REPLACE_WITH_APPROVED_MANAGED_REGISTRY_IMAGE_AT_SHA256_DIGEST"
+        }
+      }
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "SCAN_COORDINATOR",
+        "class_name": "ScanCoordinator"
+      },
+      {
+        "name": "SCAN_SLOTS",
+        "class_name": "ScanContainer"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "p2-v1",
+      "new_sqlite_classes": [
+        "ScanCoordinator",
+        "ScanContainer"
+      ]
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "SCAN_REPORTS",
+      "bucket_name": "REPLACE_WITH_PRIVATE_REPORT_BUCKET"
+    }
+  ],
+  "vars": {
+    "EMERGENCY_KILL_SWITCH": "on",
+    "MAX_CONCURRENT_SCANS": "1",
+    "MAX_CONTAINER_INSTANCES": "1",
+    "DAILY_SCAN_LIMIT": "100",
+    "PER_IP_RATE_LIMIT": "5",
+    "PER_DOMAIN_RATE_LIMIT": "10",
+    "SCAN_TIMEOUT": "180",
+    "IDLE_TIMEOUT": "60",
+    "MAX_RESPONSE_SIZE": "524288",
+    "ESTIMATED_COST_LIMIT": "50",
+    "ESTIMATED_SCAN_MICRO_USD": "20000"
+  },
+  "routes": []
+}

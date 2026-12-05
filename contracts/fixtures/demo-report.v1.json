@@ -1,0 +1,122 @@
+{
+  "mode": "demo",
+  "label": "DEMO / Sample report",
+  "report": {
+    "schemaVersion": "1.0",
+    "scanId": "demo-only",
+    "requestedUrl": "https://demo.example/",
+    "resolvedUrl": "https://demo.example/",
+    "createdAt": "2026-11-26T00:00:00Z",
+    "completedAt": "2026-11-26T00:00:01Z",
+    "status": "complete",
+    "engines": {
+      "open-seo": {
+        "engine": "open-seo",
+        "label": "SEO",
+        "engineVersion": "0.3.0",
+        "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620",
+        "status": "complete",
+        "elapsedMs": null,
+        "score": 72.0,
+        "scoreScale": {
+          "min": 0.0,
+          "max": 100.0
+        },
+        "grade": "B",
+        "resolvedUrl": null,
+        "categories": [
+          {
+            "id": "onpage",
+            "title": "On-page SEO",
+            "score": null,
+            "scoreScale": null,
+            "grade": null
+          }
+        ],
+        "coverage": {
+          "scope": "single-url",
+          "measuredFindings": 1,
+          "unknownFindings": 0,
+          "optional": {
+            "pageSpeedInsights": "not_run"
+          }
+        },
+        "findings": [
+          {
+            "id": "open-seo:title",
+            "category": "onpage",
+            "severity": "high",
+            "status": "warn",
+            "title": "Title tag",
+            "evidence": {
+              "summary": "Synthetic sample evidence."
+            },
+            "recommendation": "Make the page title more specific.",
+            "url": "https://demo.example/",
+            "source": {
+              "engine": "open-seo",
+              "ruleId": "title",
+              "engineVersion": "0.3.0",
+              "engineCommit": "cc7b9e6f85c613c146d45d63486d246d8497e620"
+            }
+          }
+        ],
+        "errors": []
+      },
+      "geo-optimizer": {
+        "engine": "geo-optimizer",
+        "label": "AI Search Readiness",
+        "engineVersion": "4.30.4",
+        "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63",
+        "status": "complete",
+        "elapsedMs": null,
+        "score": 59.0,
+        "scoreScale": {
+          "min": 0.0,
+          "max": 100.0
+        },
+        "grade": "foundation",
+        "resolvedUrl": null,
+        "categories": [
+          {
+            "id": "schema",
+            "title": "Structured data",
+            "score": null,
+            "scoreScale": null,
+            "grade": null
+          }
+        ],
+        "coverage": {
+          "scope": "single-url",
+          "measuredFindings": 1,
+          "unknownFindings": 0,
+          "optional": {
+            "modelCitationSamples": "not_run"
+          }
+        },
+        "findings": [
+          {
+            "id": "geo-optimizer:schema_jsonld",
+            "category": "schema",
+            "severity": "unknown",
+            "status": "fail",
+            "title": "JSON-LD structured data",
+            "evidence": {
+              "summary": "Synthetic sample evidence."
+            },
+            "recommendation": "Add accurate website structured data.",
+            "url": "https://demo.example/",
+            "source": {
+              "engine": "geo-optimizer",
+              "ruleId": "schema_jsonld",
+              "engineVersion": "4.30.4",
+              "engineCommit": "4f428174fc078ac4eb0a73fcccf08a612dd29e63"
+            }
+          }
+        ],
+        "errors": []
+      }
+    },
+    "errors": []
+  }
+}
